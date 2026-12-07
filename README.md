@@ -10,6 +10,8 @@
 
 ---
 
+## This Project has been archived and as such may not work anymore
+
 ### ⬇️ One-Click Install
 
 > Requires a userscript manager like [Violentmonkey](https://violentmonkey.github.io/get-it/) or [Tampermonkey](https://www.tampermonkey.net/) (Chrome / Edge / Firefox / Safari)
